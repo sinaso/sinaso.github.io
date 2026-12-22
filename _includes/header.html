@@ -1,0 +1,11 @@
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav class="site-nav" aria-label="Main">
+    <a class="button" href="{{ '/' | relative_url }}"{% if page.title == "Home" %} aria-current="page"{% endif %}>Home</a>
+    {% for node in site.pages %}{% if node.layout == "page" and node.title %}<a class="button" href="{{ node.url | relative_url }}"{% if page.url == node.url %} aria-current="page"{% endif %}>{{ node.title }}</a>
+    {% endif %}{% endfor %}<a class="button" href="{{ site.author.linkedin }}">LinkedIn</a>
+    <a class="button" href="{{ site.author.x }}">X</a>
+    </nav>
+  </div>
+</header>

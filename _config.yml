@@ -1,8 +1,8 @@
 # Setup
-title: Spangle
+title: Sina Sohangir
 logo: "/public/images/sina-sohangir.png"
-tagline: "Smart landing page"
 description: "Personal Blog"
+intro: "Notes on building data platforms, machine learning systems and AI infrastructure."
 url: https://sinaso.github.io
 baseurl: ""
 paginate: 5

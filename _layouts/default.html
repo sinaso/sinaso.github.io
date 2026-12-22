@@ -1,10 +1,9 @@
 <!DOCTYPE html>
-<html lang="en-us">
+<html lang="en">
   {% include head.html %}
-
-  <body class="theme-base-3f">
-    {% include sidebar.html %}
-
-    <div class="content container">{{ content }}</div>
+  <body>
+    {% include header.html %}
+    <main class="wrap site-main">{{ content }}</main>
+    {% include footer.html %}
   </body>
 </html>
