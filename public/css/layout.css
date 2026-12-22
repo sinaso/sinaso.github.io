@@ -28,7 +28,12 @@
 .entry h2 { margin: 0 0 0.4rem; font-size: 1.5rem; }
 .entry h2 a { transition: color 0.2s; }
 .entry h2 a::after { content: ""; position: absolute; inset: 0; }
-.entry:hover h2 a { color: var(--clay); }
+.entry:hover:not(:has(.parts:hover)) h2 a { color: var(--clay); }
+.parts { position: relative; z-index: 1; margin: 1.1rem 0 0; padding: 0; list-style: none; border-left: 2px solid var(--line); }
+.entry > div:has(.parts) + .tag { margin-top: 0.6rem; }
+@media (min-width: 48rem) { .entry > div:has(.parts) + .tag { margin-top: 0; } }
+.parts a { display: block; margin-left: -2px; padding: 0.35rem 0 0.35rem 1.1rem; color: var(--ink); border-left: 2px solid transparent; font-weight: 500; line-height: 1.4; transition: color 0.2s, border-color 0.2s; }
+.parts a:hover { color: var(--clay); border-color: var(--clay); }
 .entry .summary { margin: 0; font: 400 1.0625rem/1.55 var(--serif); }
 .tag { justify-self: start; align-self: start; padding: 0.15rem 0.7rem; border-radius: 999px; font-size: 0.82rem; font-weight: 500; color: var(--olive); background: #e4e9da; }
 .tag-ai-infrastructure { color: var(--sky); background: #dde8f2; }

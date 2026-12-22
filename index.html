@@ -3,23 +3,31 @@ layout: default
 title: Home
 ---
 
+{% comment %}
+  A post with "part_of: x" is listed under the post with "series: x", oldest first.
+{% endcomment %}
 <p class="intro">{{ site.intro }}</p>
 <div class="journal">
-{% for post in paginator.posts %}
+{% for post in site.posts %}
+{% unless post.part_of %}
 <article class="entry reveal">
   <time class="meta" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
   <div>
     <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
     <p class="summary">{{ post.summary | default: post.excerpt | strip_html | truncatewords: 40 }}</p>
+    {% if post.series %}
+    {% assign parts = site.posts | where: "part_of", post.series | sort: "date" %}
+    {% if parts.size > 0 %}
+    <ol class="parts" aria-label="Parts of {{ post.title | escape }}">
+      {% for part in parts %}
+      <li><a href="{{ part.url | relative_url }}">{{ part.title }}</a></li>
+      {% endfor %}
+    </ol>
+    {% endif %}
+    {% endif %}
   </div>
   {% if post.topic %}<span class="tag tag-{{ post.topic | slugify }}">{{ post.topic }}</span>{% endif %}
 </article>
+{% endunless %}
 {% endfor %}
 </div>
-
-{% if paginator.total_pages > 1 %}
-<nav class="pagination" aria-label="Pages">
-  <span>{% if paginator.previous_page %}<a class="button" href="{{ paginator.previous_page_path | relative_url }}">&larr; Newer</a>{% endif %}</span>
-  <span>{% if paginator.next_page %}<a class="button" href="{{ paginator.next_page_path | relative_url }}">Older &rarr;</a>{% endif %}</span>
-</nav>
-{% endif %}

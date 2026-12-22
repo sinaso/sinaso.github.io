@@ -1,5 +1,6 @@
 ---
 layout: post
+part_of: data-platform
 topic: Data platform
 summary: "How our Snowplow pipeline on Google Cloud fits together: six services, six PubSub topics and the storage behind them."
 title: Deploying Snowplow 1 - Architecture

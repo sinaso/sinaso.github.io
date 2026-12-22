@@ -1,5 +1,6 @@
 ---
 layout: post
+part_of: data-platform
 topic: Data platform
 summary: "The Terraform behind the pipeline: storage, PostgreSQL, BigQuery, networking, PubSub and permissions."
 title: Deploying Snowplow 2 - Infrastructure

@@ -1,5 +1,6 @@
 ---
 layout: post
+part_of: data-platform
 topic: Data platform
 summary: "Deploying Iglu, the collector, enrichment and the BigQuery loaders to Kubernetes, one config file at a time."
 title: Deploying Snowplow 3 - Kubernetes Cluster

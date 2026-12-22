@@ -1,5 +1,6 @@
 ---
 layout: post
+series: data-platform
 topic: Data platform
 summary: "A data platform built from scratch with open source tools: Snowplow for events, Metabase for dashboards and Growthbook for experiments."
 title: Data Platform Using Open Source Software
