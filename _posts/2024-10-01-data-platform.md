@@ -18,9 +18,9 @@ Deploying these components on GCP and GKE is straightforward but it's still a le
 
 Here is a detailed description of our Snowplow deployment:
 
-- [Deploying Snowplow 1 - Architecture](https://blog.spangle.ai/2024/09/28/snowplow-architecture.html)
-- [Deploying Snowplow 2 - Infrastructure](https://blog.spangle.ai/2024/09/29/snowplow-infra.html)
-- [Deploying Snowplow 3 - Kubernetes Cluster](https://blog.spangle.ai/2024/09/30/snowplow-cluster.html)
+- [Deploying Snowplow 1 - Architecture]({% post_url 2024-09-28-snowplow-architecture %})
+- [Deploying Snowplow 2 - Infrastructure]({% post_url 2024-09-29-snowplow-infra %})
+- [Deploying Snowplow 3 - Kubernetes Cluster]({% post_url 2024-09-30-snowplow-cluster %})
 
 ## Metabase
 
