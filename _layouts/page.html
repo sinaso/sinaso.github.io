@@ -2,7 +2,26 @@
 layout: default
 ---
 
+{% if page.photo %}
+<article class="about">
+  <header class="about-head">
+    <img class="portrait" src="{{ page.photo | relative_url }}" alt="{{ site.author.name }}" width="480" height="480" />
+    <div>
+      <h1 class="title">{{ page.heading | default: page.title }}</h1>
+      <div class="prose">{{ content }}</div>
+    </div>
+  </header>
+  <section class="cv">
+    <h2>Education</h2>
+    <ul>
+      {% for item in page.education %}<li><strong>{{ item.place }}</strong><span>{{ item.role }}</span></li>
+      {% endfor %}
+    </ul>
+  </section>
+</article>
+{% else %}
 <article class="page">
   <h1 class="title">{{ page.title }}</h1>
   <div class="prose">{{ content }}</div>
 </article>
+{% endif %}

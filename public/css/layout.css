@@ -53,3 +53,19 @@
   .post-grid .contents li { margin: 0; padding: 0.2rem 0; }
   .post-grid .contents a.current { color: var(--ink); border-color: var(--clay); font-weight: 600; }
 }
+
+/* About page */
+.about { max-width: 52rem; }
+.about-head { display: grid; gap: 1.75rem; margin-bottom: 3.5rem; }
+.about-head .title { margin-top: 0; }
+.portrait { display: block; width: 11rem; border-radius: 12px; }
+.cv { display: grid; gap: 0.75rem 2rem; padding: 1.25rem 0; border-top: 1px solid var(--line); }
+.cv h2 { margin: 0; font-size: 1rem; line-height: 1.5; letter-spacing: 0; }
+.cv ul { margin: 0; padding: 0; list-style: none; }
+.cv li { display: grid; margin-bottom: 1rem; font-size: 0.95rem; line-height: 1.5; }
+.cv strong { color: var(--ink); font-weight: 600; }
+@media (min-width: 48rem) {
+  .about-head { grid-template-columns: 15rem 1fr; gap: 3rem; align-items: center; }
+  .portrait { width: 100%; }
+  .cv { grid-template-columns: 15rem 1fr; gap: 3rem; }
+}
